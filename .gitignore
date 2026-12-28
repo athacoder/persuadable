@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+
+# KKBox data: competition rules forbid re-sharing it; everything is rebuilt from the download
+data/
+*.parquet
+*.duckdb
+
+.env
+
+# Website
+node_modules/
+web/dist/
